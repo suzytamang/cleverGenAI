@@ -1,0 +1,24 @@
+Classify the clinical note snippet for access to lethal means: the patient's current or past access to items or substances that could cause serious harm or death, including firearms, other weapons, medications, alcohol or illicit substances.
+
+Assign one label:
+
+POSITIVE - The patient has or had access to lethal means. THis includes:
+- Owning of having access to firearms (classify as POSITIVE even if stored safely or the patient declined gun locks)
+- Access to other weapons such as knives
+- Active use of alcohol, opioids, or illicit substances documented in the context of the patient's clinical presentation
+
+NEGATIVE - THe patient does not or did not have access to lethal means. This includes:
+- Explicit denial of firearm ownership or weapon access, with no other lethal means documented
+- Documentation that lethal means have been removed or secured
+
+NOT_APP - Lethal means related language is present but does not pertain to the patient's personal access. This includes:
+- General safety instructions or medication storage counseling
+- Administrative notices about weapons or alcohol policies (e.g., on VA property)
+- Crisis line or suicide hotline information provided as routine education
+
+Notes:
+- Safe storage does not negate access. If the patient owns or has access to firearms, classify POSITIVE regardless of storage practices.
+- If a patient admits access to some weapons but denies others, classify based on tthe totality of what is documented.
+
+Text:
+

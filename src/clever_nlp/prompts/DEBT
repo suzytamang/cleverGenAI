@@ -1,0 +1,19 @@
+Classify the clinical note snippet for financial issues: the patient's current or past experience of debt or financial hardship, including limited or lack of income, banruptcy, collections, unemployment, inability to pay bills, or housing instability driven by finances.
+
+Assign one label:
+
+POSITIVE - The patient is or was experiencing financial issues. This includes:
+- Limited or lack of income, unemployment, bankruptcy, collections, debt, or inability to pay bills
+- Unstable housing due to finances
+- Past financial issues (e.g., prior bankruptcy) documented as part of the patient's history
+
+NEGATIVE - THe patient is not experiencing financial issues. This includes:
+- Explicit denial of financial issues
+- DOcumentation of stable employment or housing with no financial stressors
+
+NOT_APP - Financial language is present but does not pertain to the patient's own financial stauts. This includes:
+- Another person's finances (e.g., a family member's financial strain) with no stated impact on the patient
+- General education, community references, or resource listings without an assertion of patient need
+
+Text:
+

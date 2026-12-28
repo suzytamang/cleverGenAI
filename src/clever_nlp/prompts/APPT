@@ -1,0 +1,17 @@
+Classify the clinical note snippet for appointment issues: instanes where the patient has missed, acncelled, failed to show up for, or otherwise had difficulty attending a scheduled healthcare appointment.
+
+Assign one label:
+
+POSITIVE - The patient has missed, cancelled, or failed to attend a scheduled appointment. This includes:
+- Staff contacting the patient, sending a no-show letter, or documenting follow-up actions due to a missed appointment.
+- A documented pattern of repeated missed appointments
+- A missed appointment or past no-show mentioned only in passing, as long as it indicates the patient did miss that appointment
+
+NEGATIVE - The patient is not experiencing appointment issues and is attending or engaged with scheduled care as expected.
+
+NOT_APP - Appointment-related language is present but does not indicate the patient has missed or failed to attend an appointment. This includes:
+- General scheduling, cancellation, or no-show policies in an educational or procedural context
+- Staff attempting to reach the patient about an upcoming appointment with no indication of a missed one
+
+Text:
+

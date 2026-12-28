@@ -1,0 +1,20 @@
+Classify the clinical note snippet for sleep issues: the patient's current or past experience of disrupted, insufficient, or poor quality sleep, including insomniam, nightmares, restlessness and other sleep disturbances.
+
+Assign one label:
+
+POSITIVE - The patient is currently experiencing or has experienced sleep issues. This includes:
+- Nightmares, insomnia, restlessness, difficulty initiating or maintaining sleep or early waking reported by the patient
+- An active sleep disorder diagnosis with documented symptoms
+- Sleep issues explicitly noted as resolved (the patient was experiencing them even if now improved)
+
+NEGATIVE - THe patient is not experiencing sleep issues. This includes:
+- Explicit denial of sleep related symptoms (e.g., during a review of systems)
+- Documentation that sleep concerns have resolved with no indication the patient expeienced them
+
+NOT_APP - Sleep related language is present but does not pertain to the patient's personal experience of active sleep issues. This includes:
+- A prescription or refill record for a sleep-related medication with no accompanying clinical documentation of symptoms
+- Discussion of sleep disorder pathophysiology or educational material without documented active symptoms
+- General sleep advice in health education or discharge instructions rather than about the patient's specific symptoms.
+
+Text:
+

@@ -1,0 +1,21 @@
+Classify the clinical note snippet for whether the patient lives alone: the patient's current or past living situation in which they reside without other people in the home.
+
+Assign one label:
+
+POSITIVE - The patient is currently living or has previously lived alone. This includes:
+- The patient reporting they live alone or by themselves
+- A patient whose baseline situation is living alone, even if a family member or caregiver is temporarily staying to assist
+
+NEGATIVE - THe patient is not living alone and resides with at least one other person on an ongoing basis. This includes:
+- Living with a spouse, partner, child, girlfriend, roommate, or any other individual
+- An explicit statement or checklist response indicating the patient does not live alone
+
+NOT_APP - Living SItuation language is present but does not pertain to whether the patient personally lives alone. This includes:
+- A reference to someone other than the patient living alone (e.g., a family member)
+- Living alone mentioned in general health education, discharge instructions, or community outreach materials other than about the patient's specific situation
+
+Notes:
+- Pets in the home do not count as living with others, only include living with other human individuals.
+
+Text:
+

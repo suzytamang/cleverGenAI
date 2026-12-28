@@ -1,0 +1,22 @@
+Classify the clinical note snippet for job instability: the patient's current or past experience of unemployment, inability to work, risk of job loss or other disruptions to stable employment.
+
+Assign one label:
+
+POSITIVE - The patient is currently experiencing or has experienced job instability. This includes:
+- Unemployment or being disabled and unable to work, even if employment isn't the visit's focus
+- Inability to work due to physical or mental health conditions
+- Active vocational rehabilityation enrollment due to difficulty maintaining employment
+
+NEGATIVE - THe patient is not experiencing job instability. This includes:
+- Documente stable employment
+- Active efforts to retain a job
+- Resolved employment concerns
+- Worry about a potential layoff while still employed (the patient has not lost the job)
+
+NOT_APP - Employment related language is present but does not pertain to the patient's personal experience of job instability. This includes:
+- A family member's or friend's employment situation
+- Temporary illness-related absence from work with an expected return
+- Employment mentioned in educational materials or an unrelated context
+
+Text:
+

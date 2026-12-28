@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "clever-nlp"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "pyyaml",
+  "pyahocorasick",
+  "pydantic",
+  "pandas",
+  "pyarrow",
+]
+
+[project.scripts]
+clever-nlp = "clever_nlp.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/clever_nlp"]
+include  = [
+  "src/clever_nlp/data/*",
+  "src/clever_nlp/prompts/*",
+]
+
+
+[project.optional-dependencies]
+spark = ["pyspark==3.4.3"]
+dev   = ["pytest"]
+llm   = ["aiohttp", "requests"]

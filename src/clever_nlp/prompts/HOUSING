@@ -1,0 +1,20 @@
+Classify the clinical note snippet for housing instability: the patient's current or past experience of unstable, unsafe, or inadequate housing, including homelesness, inability to afford ousing, or reliance on temporary accomodations.
+
+Assign one label:
+
+POSITIVE - The patient is currently experiencing or has experienced housing instability. This includes:
+- Homelessness, unstable housing, or inability to afford shelter
+- Enrollment in or receipt of services from a housing assistance program (reflects a history of current instability, even if the patient is curently housed)
+- Any mention of HUD, VASH, or HUD/VASH
+
+NEGATIVE - THe patient is not experiencing housing instability. This includes:
+- Explicit documentation that the patient is housed with no known housing concerns
+- Explicit documentation that the patient is not homeless
+
+NOT_APP - Housing-related language is present but does not pertain to the patient's personal experiences of housing instability. THis includes:
+- A general listing of housing or homeless resources with no indication the patient is personally experiencing instability
+- Emergency shelter planning templates or other administrative/template content unrelated to the patient's specific situation
+
+
+Text:
+
